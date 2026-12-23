@@ -1,0 +1,375 @@
+<mujoco model="Go2 Hammer - Grab and Break">
+  <compiler angle="radian" autolimits="true" />
+  <option cone="elliptic" impratio="100" timestep="0.002" />
+  <statistic center="-.18 0 .18" extent="1.05" />
+  <visual>
+    <global azimuth="110" elevation="-22" />
+    <headlight ambient=".5 .5 .5" diffuse=".7 .7 .7" specular=".2 .2 .2" />
+    <map stiffness="400" stiffnessrot="100" />
+  </visual>
+  <default>
+    <default class="go2">
+      <geom friction="0.6" margin="0.001" condim="1" />
+      <joint axis="0 1 0" damping="2" armature="0.01" frictionloss="0.2" />
+      <motor ctrlrange="-23.7 23.7" />
+      <default class="abduction">
+        <joint axis="1 0 0" range="-1.0472 1.0472" />
+      </default>
+      <default class="hip">
+        <default class="front_hip">
+          <joint range="-1.5708 3.4907" />
+        </default>
+        <default class="back_hip">
+          <joint range="-0.5236 4.5379" />
+        </default>
+      </default>
+      <default class="knee">
+        <joint range="-2.7227 -0.83776" />
+        <motor ctrlrange="-45.43 45.43" />
+      </default>
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" />
+      </default>
+      <default class="collision">
+        <geom group="3" />
+        <default class="foot">
+          <geom size="0.022" pos="-0.002 0 -0.213" priority="1" solimp="0.015 1 0.022" condim="6" friction="0.8 0.02 0.01" />
+        </default>
+      </default>
+    </default>
+  </default>
+  <asset>
+    <material name="metal" rgba=".9 .95 .95 1" />
+    <material name="black" rgba="0 0 0 1" />
+    <material name="white" rgba="1 1 1 1" />
+    <material name="gray" rgba="0.671705 0.692426 0.774270 1" />
+    <mesh file="../robots/unitree_go2/assets/base_0.obj" />
+    <mesh file="../robots/unitree_go2/assets/base_1.obj" />
+    <mesh file="../robots/unitree_go2/assets/base_2.obj" />
+    <mesh file="../robots/unitree_go2/assets/base_3.obj" />
+    <mesh file="../robots/unitree_go2/assets/base_4.obj" />
+    <mesh file="../robots/unitree_go2/assets/hip_0.obj" />
+    <mesh file="../robots/unitree_go2/assets/hip_1.obj" />
+    <mesh file="../robots/unitree_go2/assets/thigh_0.obj" />
+    <mesh file="../robots/unitree_go2/assets/thigh_1.obj" />
+    <mesh file="../robots/unitree_go2/assets/thigh_mirror_0.obj" />
+    <mesh file="../robots/unitree_go2/assets/thigh_mirror_1.obj" />
+    <mesh file="../robots/unitree_go2/assets/calf_0.obj" />
+    <mesh file="../robots/unitree_go2/assets/calf_1.obj" />
+    <mesh file="../robots/unitree_go2/assets/calf_mirror_0.obj" />
+    <mesh file="../robots/unitree_go2/assets/calf_mirror_1.obj" />
+    <mesh file="../robots/unitree_go2/assets/foot.obj" />
+    <texture type="skybox" builtin="gradient" rgb1=".27 .4 .54" rgb2=".03 .06 .12" width="128" height="512" />
+    <texture name="impact_floor_tex" type="2d" builtin="checker" rgb1=".22 .27 .34" rgb2=".31 .38 .47" width="256" height="256" />
+    <material name="impact_floor" texture="impact_floor_tex" texrepeat="5 5" texuniform="true" reflectance="0" />
+    <texture type="2d" name="texture" file="gso/Cole_Hardware_Hammer_Black/texture.png" />
+    <material name="material_0" texture="texture" specular="0.5" shininess="0.5" />
+    <mesh name="model" file="gso/Cole_Hardware_Hammer_Black/model.obj" />
+    <mesh name="model_collision_0" file="gso/Cole_Hardware_Hammer_Black/model_collision_0.obj" />
+    <mesh name="model_collision_1" file="gso/Cole_Hardware_Hammer_Black/model_collision_1.obj" />
+    <mesh name="model_collision_2" file="gso/Cole_Hardware_Hammer_Black/model_collision_2.obj" />
+    <mesh name="model_collision_3" file="gso/Cole_Hardware_Hammer_Black/model_collision_3.obj" />
+    <mesh name="model_collision_4" file="gso/Cole_Hardware_Hammer_Black/model_collision_4.obj" />
+    <mesh name="model_collision_5" file="gso/Cole_Hardware_Hammer_Black/model_collision_5.obj" />
+    <mesh name="model_collision_6" file="gso/Cole_Hardware_Hammer_Black/model_collision_6.obj" />
+    <mesh name="model_collision_7" file="gso/Cole_Hardware_Hammer_Black/model_collision_7.obj" />
+    <mesh name="model_collision_8" file="gso/Cole_Hardware_Hammer_Black/model_collision_8.obj" />
+    <mesh name="model_collision_9" file="gso/Cole_Hardware_Hammer_Black/model_collision_9.obj" />
+    <mesh name="model_collision_10" file="gso/Cole_Hardware_Hammer_Black/model_collision_10.obj" />
+    <mesh name="model_collision_11" file="gso/Cole_Hardware_Hammer_Black/model_collision_11.obj" />
+    <mesh name="model_collision_12" file="gso/Cole_Hardware_Hammer_Black/model_collision_12.obj" />
+    <mesh name="model_collision_13" file="gso/Cole_Hardware_Hammer_Black/model_collision_13.obj" />
+    <mesh name="model_collision_14" file="gso/Cole_Hardware_Hammer_Black/model_collision_14.obj" />
+    <mesh name="model_collision_15" file="gso/Cole_Hardware_Hammer_Black/model_collision_15.obj" />
+    <mesh name="model_collision_16" file="gso/Cole_Hardware_Hammer_Black/model_collision_16.obj" />
+    <mesh name="model_collision_17" file="gso/Cole_Hardware_Hammer_Black/model_collision_17.obj" />
+    <mesh name="model_collision_18" file="gso/Cole_Hardware_Hammer_Black/model_collision_18.obj" />
+    <mesh name="model_collision_19" file="gso/Cole_Hardware_Hammer_Black/model_collision_19.obj" />
+    <mesh name="model_collision_20" file="gso/Cole_Hardware_Hammer_Black/model_collision_20.obj" />
+    <mesh name="model_collision_21" file="gso/Cole_Hardware_Hammer_Black/model_collision_21.obj" />
+    <mesh name="model_collision_22" file="gso/Cole_Hardware_Hammer_Black/model_collision_22.obj" />
+    <mesh name="model_collision_23" file="gso/Cole_Hardware_Hammer_Black/model_collision_23.obj" />
+    <mesh name="model_collision_24" file="gso/Cole_Hardware_Hammer_Black/model_collision_24.obj" />
+    <mesh name="model_collision_25" file="gso/Cole_Hardware_Hammer_Black/model_collision_25.obj" />
+    <mesh name="model_collision_26" file="gso/Cole_Hardware_Hammer_Black/model_collision_26.obj" />
+    <mesh name="model_collision_27" file="gso/Cole_Hardware_Hammer_Black/model_collision_27.obj" />
+    <mesh name="model_collision_28" file="gso/Cole_Hardware_Hammer_Black/model_collision_28.obj" />
+    <mesh name="model_collision_29" file="gso/Cole_Hardware_Hammer_Black/model_collision_29.obj" />
+    <mesh name="model_collision_30" file="gso/Cole_Hardware_Hammer_Black/model_collision_30.obj" />
+    <mesh name="model_collision_31" file="gso/Cole_Hardware_Hammer_Black/model_collision_31.obj" />
+  </asset>
+  <worldbody>
+    <body name="base" pos="0 0 0.445" childclass="go2">
+      <inertial pos="0.021112 0 -0.005366" quat="-0.000543471 0.713435 -0.00173769 0.700719" mass="6.921" diaginertia="0.107027 0.0980771 0.0244531" />
+      <freejoint />
+      <geom mesh="base_0" material="black" class="visual" />
+      <geom mesh="base_1" material="black" class="visual" />
+      <geom mesh="base_2" material="black" class="visual" />
+      <geom mesh="base_3" material="white" class="visual" />
+      <geom mesh="base_4" material="gray" class="visual" />
+      <geom size="0.1881 0.04675 0.057" type="box" class="collision" />
+      <geom size="0.05 0.045" pos="0.285 0 0.01" type="cylinder" class="collision" />
+      <geom size="0.047" pos="0.293 0 -0.06" class="collision" />
+      <site name="imu" pos="-0.02557 0 0.04232" />
+      <body name="FL_hip" pos="0.1934 0.0465 0">
+        <inertial pos="-0.0054 0.00194 -0.000105" quat="0.497014 0.499245 0.505462 0.498237" mass="0.678" diaginertia="0.00088403 0.000596003 0.000479967" />
+        <joint name="FL_hip_joint" class="abduction" />
+        <geom mesh="hip_0" material="metal" class="visual" />
+        <geom mesh="hip_1" material="gray" class="visual" />
+        <geom size="0.046 0.02" pos="0 0.08 0" quat="1 1 0 0" type="cylinder" class="collision" />
+        <body name="FL_thigh" pos="0 0.0955 0">
+          <inertial pos="-0.00374 -0.0223 -0.0327" quat="0.829533 0.0847635 -0.0200632 0.551623" mass="1.152" diaginertia="0.00594973 0.00584149 0.000878787" />
+          <joint name="FL_thigh_joint" class="front_hip" />
+          <geom mesh="thigh_0" material="metal" class="visual" />
+          <geom mesh="thigh_1" material="gray" class="visual" />
+          <geom size="0.1065 0.01225 0.017" pos="0 0 -0.1065" quat="0.707107 0 0.707107 0" type="box" class="collision" />
+          <body name="FL_calf" pos="0 0 -0.213">
+            <inertial pos="0.00629595 -0.000622121 -0.141417" quat="0.710672 0.00154099 -0.00450087 0.703508" mass="0.241352" diaginertia="0.0014901 0.00146356 5.31397e-05" />
+            <joint name="FL_calf_joint" class="knee" />
+            <geom mesh="calf_0" material="gray" class="visual" />
+            <geom mesh="calf_1" material="black" class="visual" />
+            <geom size="0.012 0.06" pos="0.008 0 -0.06" quat="0.994493 0 -0.104807 0" type="cylinder" class="collision" />
+            <geom size="0.011 0.0325" pos="0.02 0 -0.148" quat="0.999688 0 0.0249974 0" type="cylinder" class="collision" />
+            <geom pos="0 0 -0.213" mesh="foot" class="visual" material="black" />
+            <geom name="FL" class="foot" />
+          </body>
+        </body>
+      </body>
+      <body name="FR_hip" pos="0.1934 -0.0465 0">
+        <inertial pos="-0.0054 -0.00194 -0.000105" quat="0.498237 0.505462 0.499245 0.497014" mass="0.678" diaginertia="0.00088403 0.000596003 0.000479967" />
+        <joint name="FR_hip_joint" class="abduction" />
+        <geom mesh="hip_0" material="metal" class="visual" quat="4.63268e-05 1 0 0" />
+        <geom mesh="hip_1" material="gray" class="visual" quat="4.63268e-05 1 0 0" />
+        <geom size="0.046 0.02" pos="0 -0.08 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision" />
+        <body name="FR_thigh" pos="0 -0.0955 0">
+          <inertial pos="-0.00374 0.0223 -0.0327" quat="0.551623 -0.0200632 0.0847635 0.829533" mass="1.152" diaginertia="0.00594973 0.00584149 0.000878787" />
+          <joint name="FR_thigh_joint" class="front_hip" />
+          <geom mesh="thigh_mirror_0" material="metal" class="visual" />
+          <geom mesh="thigh_mirror_1" material="gray" class="visual" />
+          <geom size="0.1065 0.01225 0.017" pos="0 0 -0.1065" quat="0.707107 0 0.707107 0" type="box" class="collision" />
+          <body name="FR_calf" pos="0 0 -0.213">
+            <inertial pos="0.00629595 0.000622121 -0.141417" quat="0.703508 -0.00450087 0.00154099 0.710672" mass="0.241352" diaginertia="0.0014901 0.00146356 5.31397e-05" />
+            <joint name="FR_calf_joint" class="knee" />
+            <geom mesh="calf_mirror_0" material="gray" class="visual" />
+            <geom mesh="calf_mirror_1" material="black" class="visual" />
+            <geom size="0.013 0.06" pos="0.01 0 -0.06" quat="0.995004 0 -0.0998334 0" type="cylinder" class="collision" />
+            <geom size="0.011 0.0325" pos="0.02 0 -0.148" quat="0.999688 0 0.0249974 0" type="cylinder" class="collision" />
+            <geom pos="0 0 -0.213" mesh="foot" class="visual" material="black" />
+            <geom name="FR" class="foot" />
+          </body>
+        </body>
+      </body>
+      <body name="RL_hip" pos="-0.1934 0.0465 0">
+        <inertial pos="0.0054 0.00194 -0.000105" quat="0.505462 0.498237 0.497014 0.499245" mass="0.678" diaginertia="0.00088403 0.000596003 0.000479967" />
+        <joint name="RL_hip_joint" class="abduction" />
+        <geom mesh="hip_0" material="metal" class="visual" quat="4.63268e-05 0 1 0" />
+        <geom mesh="hip_1" material="gray" class="visual" quat="4.63268e-05 0 1 0" />
+        <geom size="0.046 0.02" pos="0 0.08 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision" />
+        <body name="RL_thigh" pos="0 0.0955 0">
+          <inertial pos="-0.00374 -0.0223 -0.0327" quat="0.829533 0.0847635 -0.0200632 0.551623" mass="1.152" diaginertia="0.00594973 0.00584149 0.000878787" />
+          <joint name="RL_thigh_joint" class="back_hip" />
+          <geom mesh="thigh_0" material="metal" class="visual" />
+          <geom mesh="thigh_1" material="gray" class="visual" />
+          <geom size="0.1065 0.01225 0.017" pos="0 0 -0.1065" quat="0.707107 0 0.707107 0" type="box" class="collision" />
+          <body name="RL_calf" pos="0 0 -0.213">
+            <inertial pos="0.00629595 -0.000622121 -0.141417" quat="0.710672 0.00154099 -0.00450087 0.703508" mass="0.241352" diaginertia="0.0014901 0.00146356 5.31397e-05" />
+            <joint name="RL_calf_joint" class="knee" />
+            <geom mesh="calf_0" material="gray" class="visual" />
+            <geom mesh="calf_1" material="black" class="visual" />
+            <geom size="0.013 0.06" pos="0.01 0 -0.06" quat="0.995004 0 -0.0998334 0" type="cylinder" class="collision" />
+            <geom size="0.011 0.0325" pos="0.02 0 -0.148" quat="0.999688 0 0.0249974 0" type="cylinder" class="collision" />
+            <geom pos="0 0 -0.213" mesh="foot" class="visual" material="black" />
+            <geom name="RL" class="foot" />
+          </body>
+        </body>
+      </body>
+      <body name="RR_hip" pos="-0.1934 -0.0465 0">
+        <inertial pos="0.0054 -0.00194 -0.000105" quat="0.499245 0.497014 0.498237 0.505462" mass="0.678" diaginertia="0.00088403 0.000596003 0.000479967" />
+        <joint name="RR_hip_joint" class="abduction" />
+        <geom mesh="hip_0" material="metal" class="visual" quat="2.14617e-09 4.63268e-05 4.63268e-05 -1" />
+        <geom mesh="hip_1" material="gray" class="visual" quat="2.14617e-09 4.63268e-05 4.63268e-05 -1" />
+        <geom size="0.046 0.02" pos="0 -0.08 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision" />
+        <body name="RR_thigh" pos="0 -0.0955 0">
+          <inertial pos="-0.00374 0.0223 -0.0327" quat="0.551623 -0.0200632 0.0847635 0.829533" mass="1.152" diaginertia="0.00594973 0.00584149 0.000878787" />
+          <joint name="RR_thigh_joint" class="back_hip" />
+          <geom mesh="thigh_mirror_0" material="metal" class="visual" />
+          <geom mesh="thigh_mirror_1" material="gray" class="visual" />
+          <geom size="0.1065 0.01225 0.017" pos="0 0 -0.1065" quat="0.707107 0 0.707107 0" type="box" class="collision" />
+          <body name="RR_calf" pos="0 0 -0.213">
+            <inertial pos="0.00629595 0.000622121 -0.141417" quat="0.703508 -0.00450087 0.00154099 0.710672" mass="0.241352" diaginertia="0.0014901 0.00146356 5.31397e-05" />
+            <joint name="RR_calf_joint" class="knee" />
+            <geom mesh="calf_mirror_0" material="gray" class="visual" />
+            <geom mesh="calf_mirror_1" material="black" class="visual" />
+            <geom size="0.013 0.06" pos="0.01 0 -0.06" quat="0.995004 0 -0.0998334 0" type="cylinder" class="collision" />
+            <geom size="0.011 0.0325" pos="0.02 0 -0.148" quat="0.999688 0 0.0249974 0" type="cylinder" class="collision" />
+            <geom pos="0 0 -0.213" mesh="foot" class="visual" material="black" />
+            <geom name="RR" class="foot" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <light pos="-1 -1 3" dir=".2 .2 -1" directional="true" castshadow="false" />
+    <geom name="floor" type="plane" size="3 3 .05" material="impact_floor" friction="1 .005 .0001" condim="3" />
+    <body name="hammer" pos="-0.55 0 0.005">
+      <freejoint name="hammer_free" />
+      <geom material="material_0" mesh="model" type="mesh" contype="0" conaffinity="0" group="2" mass="0" />
+      <geom mesh="model_collision_0" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_1" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_2" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_3" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_4" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_5" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_6" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_7" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_8" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_9" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_10" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_11" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_12" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_13" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_14" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_15" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_16" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_17" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_18" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_19" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_20" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_21" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_22" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_23" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_24" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_25" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_26" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_27" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_28" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_29" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_30" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+      <geom mesh="model_collision_31" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
+    </body>
+    <body name="fragment_base" pos="15.00 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_base" />
+      <inertial pos="0.021112 0 -0.005366" quat="-0.000543471 0.713435 -0.00173769 0.700719" mass="6.921" diaginertia="0.107027 0.0980771 0.0244531" />
+      <geom mesh="base_0" material="black" class="visual" />
+      <geom mesh="base_1" material="black" class="visual" />
+      <geom mesh="base_2" material="black" class="visual" />
+      <geom mesh="base_3" material="white" class="visual" />
+      <geom mesh="base_4" material="gray" class="visual" />
+      <geom size="0.1881 0.04675 0.057" type="box" class="collision" />
+      <geom size="0.05 0.045" pos="0.285 0 0.01" type="cylinder" class="collision" />
+      <geom size="0.047" pos="0.293 0 -0.06" class="collision" />
+    </body>
+    <body name="fragment_FL_hip" pos="15.80 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_FL_hip" />
+      <inertial pos="-0.0054 0.00194 -0.000105" quat="0.497014 0.499245 0.505462 0.498237" mass="0.678" diaginertia="0.00088403 0.000596003 0.000479967" />
+      <geom mesh="hip_0" material="metal" class="visual" />
+      <geom mesh="hip_1" material="gray" class="visual" />
+      <geom size="0.046 0.02" pos="0 0.08 0" quat="1 1 0 0" type="cylinder" class="collision" />
+    </body>
+    <body name="fragment_FL_thigh" pos="16.60 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_FL_thigh" />
+      <inertial pos="-0.00374 -0.0223 -0.0327" quat="0.829533 0.0847635 -0.0200632 0.551623" mass="1.152" diaginertia="0.00594973 0.00584149 0.000878787" />
+      <geom mesh="thigh_0" material="metal" class="visual" />
+      <geom mesh="thigh_1" material="gray" class="visual" />
+      <geom size="0.1065 0.01225 0.017" pos="0 0 -0.1065" quat="0.707107 0 0.707107 0" type="box" class="collision" />
+    </body>
+    <body name="fragment_FL_calf" pos="17.40 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_FL_calf" />
+      <inertial pos="0.00629595 -0.000622121 -0.141417" quat="0.710672 0.00154099 -0.00450087 0.703508" mass="0.241352" diaginertia="0.0014901 0.00146356 5.31397e-05" />
+      <geom mesh="calf_0" material="gray" class="visual" />
+      <geom mesh="calf_1" material="black" class="visual" />
+      <geom size="0.012 0.06" pos="0.008 0 -0.06" quat="0.994493 0 -0.104807 0" type="cylinder" class="collision" />
+      <geom size="0.011 0.0325" pos="0.02 0 -0.148" quat="0.999688 0 0.0249974 0" type="cylinder" class="collision" />
+      <geom pos="0 0 -0.213" mesh="foot" class="visual" material="black" />
+      <geom name="fragment_FL" class="foot" />
+    </body>
+    <body name="fragment_FR_hip" pos="18.20 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_FR_hip" />
+      <inertial pos="-0.0054 -0.00194 -0.000105" quat="0.498237 0.505462 0.499245 0.497014" mass="0.678" diaginertia="0.00088403 0.000596003 0.000479967" />
+      <geom mesh="hip_0" material="metal" class="visual" quat="4.63268e-05 1 0 0" />
+      <geom mesh="hip_1" material="gray" class="visual" quat="4.63268e-05 1 0 0" />
+      <geom size="0.046 0.02" pos="0 -0.08 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision" />
+    </body>
+    <body name="fragment_FR_thigh" pos="19.00 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_FR_thigh" />
+      <inertial pos="-0.00374 0.0223 -0.0327" quat="0.551623 -0.0200632 0.0847635 0.829533" mass="1.152" diaginertia="0.00594973 0.00584149 0.000878787" />
+      <geom mesh="thigh_mirror_0" material="metal" class="visual" />
+      <geom mesh="thigh_mirror_1" material="gray" class="visual" />
+      <geom size="0.1065 0.01225 0.017" pos="0 0 -0.1065" quat="0.707107 0 0.707107 0" type="box" class="collision" />
+    </body>
+    <body name="fragment_FR_calf" pos="19.80 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_FR_calf" />
+      <inertial pos="0.00629595 0.000622121 -0.141417" quat="0.703508 -0.00450087 0.00154099 0.710672" mass="0.241352" diaginertia="0.0014901 0.00146356 5.31397e-05" />
+      <geom mesh="calf_mirror_0" material="gray" class="visual" />
+      <geom mesh="calf_mirror_1" material="black" class="visual" />
+      <geom size="0.013 0.06" pos="0.01 0 -0.06" quat="0.995004 0 -0.0998334 0" type="cylinder" class="collision" />
+      <geom size="0.011 0.0325" pos="0.02 0 -0.148" quat="0.999688 0 0.0249974 0" type="cylinder" class="collision" />
+      <geom pos="0 0 -0.213" mesh="foot" class="visual" material="black" />
+      <geom name="fragment_FR" class="foot" />
+    </body>
+    <body name="fragment_RL_hip" pos="20.60 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_RL_hip" />
+      <inertial pos="0.0054 0.00194 -0.000105" quat="0.505462 0.498237 0.497014 0.499245" mass="0.678" diaginertia="0.00088403 0.000596003 0.000479967" />
+      <geom mesh="hip_0" material="metal" class="visual" quat="4.63268e-05 0 1 0" />
+      <geom mesh="hip_1" material="gray" class="visual" quat="4.63268e-05 0 1 0" />
+      <geom size="0.046 0.02" pos="0 0.08 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision" />
+    </body>
+    <body name="fragment_RL_thigh" pos="21.40 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_RL_thigh" />
+      <inertial pos="-0.00374 -0.0223 -0.0327" quat="0.829533 0.0847635 -0.0200632 0.551623" mass="1.152" diaginertia="0.00594973 0.00584149 0.000878787" />
+      <geom mesh="thigh_0" material="metal" class="visual" />
+      <geom mesh="thigh_1" material="gray" class="visual" />
+      <geom size="0.1065 0.01225 0.017" pos="0 0 -0.1065" quat="0.707107 0 0.707107 0" type="box" class="collision" />
+    </body>
+    <body name="fragment_RL_calf" pos="22.20 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_RL_calf" />
+      <inertial pos="0.00629595 -0.000622121 -0.141417" quat="0.710672 0.00154099 -0.00450087 0.703508" mass="0.241352" diaginertia="0.0014901 0.00146356 5.31397e-05" />
+      <geom mesh="calf_0" material="gray" class="visual" />
+      <geom mesh="calf_1" material="black" class="visual" />
+      <geom size="0.013 0.06" pos="0.01 0 -0.06" quat="0.995004 0 -0.0998334 0" type="cylinder" class="collision" />
+      <geom size="0.011 0.0325" pos="0.02 0 -0.148" quat="0.999688 0 0.0249974 0" type="cylinder" class="collision" />
+      <geom pos="0 0 -0.213" mesh="foot" class="visual" material="black" />
+      <geom name="fragment_RL" class="foot" />
+    </body>
+    <body name="fragment_RR_hip" pos="23.00 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_RR_hip" />
+      <inertial pos="0.0054 -0.00194 -0.000105" quat="0.499245 0.497014 0.498237 0.505462" mass="0.678" diaginertia="0.00088403 0.000596003 0.000479967" />
+      <geom mesh="hip_0" material="metal" class="visual" quat="2.14617e-09 4.63268e-05 4.63268e-05 -1" />
+      <geom mesh="hip_1" material="gray" class="visual" quat="2.14617e-09 4.63268e-05 4.63268e-05 -1" />
+      <geom size="0.046 0.02" pos="0 -0.08 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision" />
+    </body>
+    <body name="fragment_RR_thigh" pos="23.80 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_RR_thigh" />
+      <inertial pos="-0.00374 0.0223 -0.0327" quat="0.551623 -0.0200632 0.0847635 0.829533" mass="1.152" diaginertia="0.00594973 0.00584149 0.000878787" />
+      <geom mesh="thigh_mirror_0" material="metal" class="visual" />
+      <geom mesh="thigh_mirror_1" material="gray" class="visual" />
+      <geom size="0.1065 0.01225 0.017" pos="0 0 -0.1065" quat="0.707107 0 0.707107 0" type="box" class="collision" />
+    </body>
+    <body name="fragment_RR_calf" pos="24.60 0 5" childclass="go2" gravcomp="1">
+      <freejoint name="fragment_joint_RR_calf" />
+      <inertial pos="0.00629595 0.000622121 -0.141417" quat="0.703508 -0.00450087 0.00154099 0.710672" mass="0.241352" diaginertia="0.0014901 0.00146356 5.31397e-05" />
+      <geom mesh="calf_mirror_0" material="gray" class="visual" />
+      <geom mesh="calf_mirror_1" material="black" class="visual" />
+      <geom size="0.013 0.06" pos="0.01 0 -0.06" quat="0.995004 0 -0.0998334 0" type="cylinder" class="collision" />
+      <geom size="0.011 0.0325" pos="0.02 0 -0.148" quat="0.999688 0 0.0249974 0" type="cylinder" class="collision" />
+      <geom pos="0 0 -0.213" mesh="foot" class="visual" material="black" />
+      <geom name="fragment_RR" class="foot" />
+    </body>
+  </worldbody>
+  <actuator>
+    <motor class="abduction" name="FL_hip" joint="FL_hip_joint" />
+    <motor class="hip" name="FL_thigh" joint="FL_thigh_joint" />
+    <motor class="knee" name="FL_calf" joint="FL_calf_joint" />
+    <motor class="abduction" name="FR_hip" joint="FR_hip_joint" />
+    <motor class="hip" name="FR_thigh" joint="FR_thigh_joint" />
+    <motor class="knee" name="FR_calf" joint="FR_calf_joint" />
+    <motor class="abduction" name="RL_hip" joint="RL_hip_joint" />
+    <motor class="hip" name="RL_thigh" joint="RL_thigh_joint" />
+    <motor class="knee" name="RL_calf" joint="RL_calf_joint" />
+    <motor class="abduction" name="RR_hip" joint="RR_hip_joint" />
+    <motor class="hip" name="RR_thigh" joint="RR_thigh_joint" />
+    <motor class="knee" name="RR_calf" joint="RR_calf_joint" />
+  </actuator>
+  <keyframe>
+    <key name="home" qpos="0 0 0.27 1 0 0 0 0 0.9 -1.8 0 0.9 -1.8 0 0.9 -1.8 0 0.9 -1.8 -0.55 0 0.005 1 0 0 0 15.00 0 5 1 0 0 0 15.80 0 5 1 0 0 0 16.60 0 5 1 0 0 0 17.40 0 5 1 0 0 0 18.20 0 5 1 0 0 0 19.00 0 5 1 0 0 0 19.80 0 5 1 0 0 0 20.60 0 5 1 0 0 0 21.40 0 5 1 0 0 0 22.20 0 5 1 0 0 0 23.00 0 5 1 0 0 0 23.80 0 5 1 0 0 0 24.60 0 5 1 0 0 0" ctrl="0 0 0 0 0 0 0 0 0 0 0 0" />
+  </keyframe>
+</mujoco>
